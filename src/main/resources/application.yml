@@ -1,0 +1,11 @@
+cat:
+  age: 3
+  now: 健康
+  name: 耄耋
+
+
+  #静态资源增加前缀实例
+#spring:
+ # mvc:
+   # static-path-pattern: /Nne/**
+
